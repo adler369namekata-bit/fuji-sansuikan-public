@@ -1,2 +1,7 @@
-.header .brand--image{flex:0 0 auto;width:clamp(170px,16vw,202.5px);max-width:48vw}
+.header .brand--image{flex:0 0 auto;width:clamp(170px,16vw,187.25px);max-width:48vw}
 .header .brand.brand--image .header-logo{display:block;width:100%;height:auto;max-height:74px;object-fit:contain}
+
+/* Same unmodified artwork; user-approved light support only under the footer logo. */
+.landscape-footer .footer-main .brand--image{width:100%;max-width:280px;padding:12px 14px;background:#fffefa}
+.landscape-footer .footer-main .brand--image .footer-brand-logo{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;filter:none;background:none}
+@media(max-width:600px){.landscape-footer .footer-main .brand--image{max-width:240px}}
