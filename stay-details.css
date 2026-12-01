@@ -15,3 +15,7 @@
 .bath-use-details .bath-hours{font-family:"Bodoni MT",Didot,"Times New Roman",serif;font-size:26px;font-weight:400;letter-spacing:.015em;white-space:nowrap}
 html[lang=th] .rooms-total-prefix,html[lang=th] .rooms-total-suffix,html[lang=th] .bath-audience{font-family:"Sansuikan Thai Serif",serif}
 @media(max-width:600px){.rooms-total{margin-bottom:28px}.rooms-total-line{gap:8px}.rooms-total-line::before,.rooms-total-line::after{max-width:44px;min-width:16px;flex-basis:24px}.rooms-total-prefix,.rooms-total-suffix{font-size:13px;max-width:32%}.rooms-total-number{font-size:58px}.bath-use-details{padding:16px 0;margin-top:22px}.bath-use-details>div{gap:10px}.bath-use-details .bath-audience{font-size:20px}.bath-use-details .bath-hours{font-size:23px}}
+
+/* Shared outdoor-bath heading: home and detail panels use the same usage rules. */
+.bath-use-title{margin:26px 0 0;font-family:var(--serif);font-size:22px;font-weight:400;line-height:1.6;letter-spacing:.04em}
+html[lang=th] .bath-use-title{font-family:"Sansuikan Thai Serif",serif}
