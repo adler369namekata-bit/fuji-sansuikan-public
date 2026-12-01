@@ -1,0 +1,30 @@
+/* Scoped to the two views on sightseeing pages. */
+.guide-tabs{display:grid;grid-template-columns:1fr 1fr;width:84%;max-width:1100px;margin:0 auto 40px;gap:15px}.guide-tabs a{font-family:var(--serif);display:flex;justify-content:center;align-items:center;min-height:60px;padding:12px;text-align:center;line-height:1.6;border:1px solid #a1a99b;text-decoration:none}.guide-tabs a[aria-selected=true]{color:#fff;background:#354b3b;border-color:#354b3b}.guide-tabs a:focus-visible{outline:3px solid #897550;outline-offset:3px}.guide-panel[hidden]{display:none}.local-sights{width:84%;max-width:1100px;margin:0 auto 95px}.local-sights>h2{font-family:var(--serif);font-weight:400;font-size:30px;margin-bottom:35px}.local-sights-pending{padding:50px 0;line-height:2}.local-spot{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;margin-bottom:65px;padding-bottom:45px;border-bottom:1px solid var(--line);align-items:start}.local-spot-photo{aspect-ratio:3/2;overflow:hidden}.local-spot-photo img{width:100%;height:100%;object-fit:cover;border-radius:0}.local-photo-pending{height:100%;width:100%;display:flex;align-items:center;justify-content:center;background:#eeece4;color:#62675f;min-height:180px}.local-spot h3{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.7;margin-bottom:15px}.local-spot-copy>p{font-size:14px;line-height:2;margin-bottom:22px}.local-spot dl{font-size:12px;line-height:1.8}.local-spot dl>div{display:grid;grid-template-columns:35% 1fr;gap:15px;border-top:1px solid var(--line);padding:12px 0}.local-spot dd{margin:0;overflow-wrap:anywhere}.local-spot dd a{text-decoration:underline;text-underline-offset:3px}@media(max-width:900px){.local-spot{gap:25px;grid-template-columns:1fr 1.1fr}}@media(max-width:600px){.guide-tabs{width:88%;gap:10px;margin-bottom:30px}.guide-tabs a{min-height:58px;font-size:16px}.local-sights{width:88%;margin-bottom:65px}.local-sights>h2{font-size:26px}.local-spot{grid-template-columns:1fr;gap:25px;margin-bottom:45px;padding-bottom:35px}.local-spot h3{font-size:23px}.local-spot dl>div{grid-template-columns:36% 1fr;gap:12px}}
+.local-reference-note{font-size:13px;line-height:2;margin:-10px 0 40px;color:var(--muted)}
+/* Label illustrative scenery without presenting it as an attraction photograph. */
+.local-spot-photo.preview-illustration{aspect-ratio:auto;overflow:visible}
+.local-spot-photo.preview-illustration img{height:auto;aspect-ratio:3/2;object-fit:cover}
+.preview-illustration figcaption{font-size:12px;line-height:1.8;color:var(--muted);margin-top:12px}
+/* Supplied attraction photos: isolated from the annual events and season tabs. */
+#nearby-sights .local-spots-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 26px;align-items:stretch}
+#nearby-sights .local-spot{display:flex;grid-template-columns:minmax(0,1fr);flex-direction:column;min-width:0;margin:0;padding:0;border:0;gap:10px;align-items:stretch}
+#nearby-sights .local-spot-photo{position:relative;width:100%;aspect-ratio:4/3;overflow:hidden;margin:0;background:#e8e5dc}
+#nearby-sights .local-spot-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0}
+#nearby-sights .local-spot h3{font-size:21px;line-height:1.65;letter-spacing:.015em;margin:0;min-width:0;overflow-wrap:anywhere}
+#nearby-sights .local-description{font-size:14px;line-height:1.9;margin:0;letter-spacing:.015em}
+#nearby-sights .local-travel{font-size:12px;line-height:1.8;margin:0;color:var(--muted);letter-spacing:0}
+#nearby-sights .local-official-link{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;line-height:1.7;min-height:44px;color:#354b3b;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+#nearby-sights .local-official-link span{flex-shrink:0}
+#nearby-sights .local-legacy-details{font-size:12px;line-height:1.9;margin-bottom:28px;min-width:0}
+#nearby-sights .local-legacy-details summary{cursor:pointer;min-height:44px;padding:6px 0;text-underline-offset:3px;overflow-wrap:anywhere}
+#nearby-sights .local-legacy-details[open] summary{text-decoration:underline}
+#nearby-sights .local-legacy-details>p{font-size:11px;color:var(--muted);margin:5px 0 12px}
+#nearby-sights .local-legacy-details dl{margin:0;font-size:11px;line-height:1.8}
+#nearby-sights .local-legacy-details dl>div{grid-template-columns:1fr;gap:3px;padding:8px 0}
+#nearby-sights .local-legacy-details dd{margin:0}
+#nearby-sights .local-spot a:focus-visible,#nearby-sights summary:focus-visible{outline:2px solid #69764e;outline-offset:3px}
+/* Shared grid rows align titles, descriptions and links within each group. */
+@supports(grid-template-rows:subgrid){#nearby-sights .local-spot{display:grid;grid-template-rows:subgrid;grid-row:span 6;row-gap:10px}}
+@media(max-width:900px){#nearby-sights .local-spots-grid{column-gap:20px}#nearby-sights .local-spot h3{font-size:19px}}
+@media(max-width:600px){#nearby-sights .local-spots-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;row-gap:8px}#nearby-sights .local-spot{row-gap:8px}#nearby-sights .local-spot h3{font-size:16px;line-height:1.65}#nearby-sights .local-description{font-size:12px;line-height:1.9}#nearby-sights .local-travel{font-size:11px;line-height:1.8}#nearby-sights .local-official-link{font-size:12px;gap:6px}#nearby-sights .local-legacy-details{font-size:11px;margin-bottom:24px}}
+@media(max-width:340px){#nearby-sights .local-spots-grid{grid-template-columns:minmax(0,1fr)}#nearby-sights .local-spot h3{font-size:19px}#nearby-sights .local-description{font-size:14px}}

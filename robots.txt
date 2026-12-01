@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adler369namekata-bit.github.io/fuji-sansuikan-public/sitemap.xml

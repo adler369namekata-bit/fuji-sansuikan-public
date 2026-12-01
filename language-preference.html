@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><title>Local language preference</title><script src="i18n-catalog.js"></script></head><body><script>
+// Shared local-file storage: file:// browsers may isolate storage by HTML filename.
+(() => {
+ const namespace='fuji-sansuikan-language';
+ const key='fuji-sansuikan.language.v1';
+ addEventListener('message',event=>{
+  const data=event.data;
+  if(event.source!==parent||!data||data.namespace!==namespace||!data.id)return;
+  if(data.action!=='get'&&data.action!=='set')return;
+  let value=null;
+  try {
+   if(data.action==='set'&&window.SANSUIKAN_I18N.locales.some(item=>item.code===data.value))localStorage.setItem(key,data.value);
+   value=localStorage.getItem(key);
+  } catch (_) {}
+  parent.postMessage({namespace,id:data.id,value},'*');
+ });
+})();
+</script></body></html>

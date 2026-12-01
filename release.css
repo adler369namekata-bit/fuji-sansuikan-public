@@ -1,0 +1,7 @@
+/* Nine-link navigation: retain the existing header design and logo. */
+@media(min-width:901px){.header{height:auto;min-height:96px;padding-top:16px;padding-bottom:16px}#navigation{flex:1;min-width:0;margin-left:32px;flex-wrap:wrap;justify-content:flex-end;gap:6px 18px}#navigation a{line-height:1.8;padding:4px 0;overflow-wrap:anywhere;max-width:235px}}
+@media(max-width:900px){#navigation{max-height:calc(100svh - 180px);overflow-y:auto;overscroll-behavior:contain}#navigation a{min-height:44px;line-height:1.65}}
+/* Remove only the space formerly occupied by the footer image logo.
+   Photograph, overlay, colours, brush font and English wordmark remain unchanged. */
+.landscape-footer .footer-main .brand{gap:0}
+.landscape-footer .footer-main>p,.landscape-footer .footer-links{margin-top:0}

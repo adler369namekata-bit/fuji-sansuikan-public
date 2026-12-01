@@ -1,0 +1,12 @@
+/* Room guide only; keep the existing alternating photo/copy composition. */
+.rooms-common{width:84%;max-width:1250px;margin:0 auto 48px}
+.rooms-common>p{font-size:17px;line-height:2.1}
+.rooms-common .rooms-photo-note{font-size:12px;line-height:1.9;color:var(--muted);margin-top:16px}
+.rooms-page .room-type{grid-template-columns:1fr 1fr}
+.rooms-page .room-type-photo{width:100%;aspect-ratio:4/3;position:relative;overflow:hidden;background:#eeece5}
+.rooms-page .room-type-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.rooms-page .room-basics{margin:28px 0 0;padding:0;font-size:14px;line-height:1.8}
+.rooms-page .room-basics>div{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:12px 0;border-top:1px solid var(--line)}
+.rooms-page .room-basics dd{margin:0}
+.rooms-page .room-type h2{overflow-wrap:anywhere;text-wrap:balance}
+@media(max-width:600px){.rooms-common{width:86%;margin-bottom:35px}.rooms-common>p{font-size:16px}.rooms-common .rooms-photo-note{font-size:12px}.rooms-page .room-type .room-type-photo{width:94%}.rooms-page .room-basics{margin-top:22px;font-size:14px}}
