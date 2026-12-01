@@ -22,7 +22,7 @@
       clearInterval(timer);
       pause.setAttribute('aria-label', playing ? pause.dataset.pauseLabel : pause.dataset.playLabel);
       pause.firstElementChild.textContent = playing ? 'Ⅱ' : '▷';
-      if (playing && !document.hidden) timer = setInterval(() => show((current + 1) % slides.length), 8000);
+      if (playing && !document.hidden) timer = setInterval(() => show((current + 1) % slides.length), 4000);
     };
     dots.forEach((dot,index) => dot.addEventListener('click', () => { playing = false; show(index); schedule(); }));
     pause.addEventListener('click', () => { playing = !playing; schedule(); });
