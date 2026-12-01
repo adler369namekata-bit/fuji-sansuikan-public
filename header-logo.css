@@ -1,0 +1,2 @@
+.header .brand--image{flex:0 0 auto;width:clamp(170px,16vw,202.5px);max-width:48vw}
+.header .brand.brand--image .header-logo{display:block;width:100%;height:auto;max-height:74px;object-fit:contain}
