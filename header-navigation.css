@@ -1,0 +1,11 @@
+/* Shared header navigation only; preserve every label, destination and body style. */
+header.header #navigation{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-end;flex:1;min-width:0;margin-left:28px;gap:8px 0;font-family:"Yu Gothic","Hiragino Kaku Gothic ProN","Noto Sans",system-ui,sans-serif;font-size:16px;font-weight:600;letter-spacing:0;color:#222}
+header.header #navigation a{display:inline-flex;align-items:center;justify-content:center;min-width:0;max-width:240px;min-height:44px;padding:5px 14px;border:0;line-height:1.5;font:inherit;font-size:inherit;line-height:1.5;color:#222;text-align:center;letter-spacing:0;white-space:normal;overflow-wrap:anywhere;transition:color .18s ease}
+header.header #navigation a+a{border-inline-start:1px solid #d7dce0}
+header.header #navigation a:hover,header.header #navigation a[aria-current="page"]{color:#244563}
+header.header #navigation a[aria-current="page"]{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:8px}
+header.header #navigation a:focus-visible{outline:2px solid #244563;outline-offset:-2px;color:#244563}
+header.header .menu-toggle{font-family:"Yu Gothic","Hiragino Kaku Gothic ProN",system-ui,sans-serif;font-size:16px;font-weight:600;color:#222;letter-spacing:0;min-height:44px}
+html[lang=th] header.header #navigation,html[lang=th] header.header .menu-toggle{font-family:"Sansuikan Thai",sans-serif}
+@media(min-width:901px) and (max-width:1279px){header.header #navigation{font-size:15px;margin-left:20px}header.header #navigation a{padding-inline:10px}}
+@media(max-width:900px){header.header #navigation{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;flex-wrap:nowrap;align-items:stretch;justify-content:flex-start;margin-left:0;gap:0;padding:16px 5%;font-size:16px;max-height:calc(100svh - 150px);overflow-y:auto;overscroll-behavior:contain}header.header #navigation.is-open{display:flex}header.header #navigation a{width:100%;max-width:none;min-height:48px;justify-content:flex-start;padding:12px 10px;text-align:left}header.header #navigation a+a{border-inline-start:0;border-top:1px solid #d7dce0}}
