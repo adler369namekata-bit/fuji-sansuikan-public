@@ -1,0 +1,113 @@
+/* Regular WOFF2 subsets cover the site's current copy. Local serif fallbacks
+   cover newly added characters and keep copy visible during font loading. */
+@font-face {
+  font-family: "Noto Serif JP";
+  src: url("fonts/noto-serif-jp-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Serif KR";
+  src: url("fonts/noto-serif-kr-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Serif SC";
+  src: url("fonts/noto-serif-sc-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Serif TC";
+  src: url("fonts/noto-serif-tc-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Serif";
+  src: url("fonts/noto-serif-latin-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --copy-serif: "Noto Serif", Georgia, "Times New Roman", serif;
+}
+
+:lang(ja) {
+  --copy-serif: "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", serif;
+}
+
+:lang(ko) {
+  --copy-serif: "Noto Serif KR", "Noto Serif CJK KR", Batang, serif;
+}
+
+:lang(zh-Hans) {
+  --copy-serif: "Noto Serif SC", "Noto Serif CJK SC", "Songti SC", SimSun, serif;
+}
+
+:lang(zh-Hant) {
+  --copy-serif: "Noto Serif TC", "Noto Serif CJK TC", "Songti TC", PMingLiU, serif;
+}
+
+:lang(th) {
+  --copy-serif: "Sansuikan Thai Serif", "Sansuikan Thai", serif;
+}
+
+/* Keep page labels, booking copy, contact data, and numeric displays in
+   their existing styles. Apply the new typography to reading copy. */
+main :is(
+  p:not(.eyebrow, .breadcrumb, .prototype, .hero-caption, .rooms-total-caption,
+        .meal-after-label, .meal-price, .route-total, .local-travel,
+        .access-last-options, .access-checked),
+  figcaption,
+  .information dd,
+  .coupon-conditions li
+):not(:is(nav, form, .hero, .editorial-hero, .hero-copy, .closing, .booking-strip,
+          .editorial-access, .access-contact, .rooms-page .information) *) {
+  font-family: var(--copy-serif);
+  font-weight: 400;
+  line-height: 1.9;
+  letter-spacing: .02em;
+  overflow-wrap: anywhere;
+}
+
+main :is(
+  .concept-copy p:not(.eyebrow),
+  .story-caption p,
+  .bath-content p:not(.eyebrow),
+  .facility-copy p:not(.eyebrow),
+  .feature-copy > p:not(.eyebrow),
+  .information dd,
+  .access-last-mile p:not(.access-last-options),
+  .access-parking p:not(.eyebrow, .access-travel-note, .access-checked, .access-note),
+  .faq-list .faq-answer p,
+  .coupon-conditions li
+):not(.rooms-page .information dd) {
+  font-size: .875rem;
+}
+
+main :is(.page-intro > p:not(.breadcrumb, .eyebrow), .rooms-common > p) {
+  font-size: 1rem;
+}
+
+main .coupon-lead {
+  font-size: .9375rem;
+}
+
+@media (max-width: 700px) {
+  main .coupon-lead {
+    font-size: .875rem;
+  }
+}
+
+@media (max-width: 600px) {
+  main :is(.page-intro > p:not(.breadcrumb, .eyebrow), .rooms-common > p) {
+    font-size: .9375rem;
+  }
+}
